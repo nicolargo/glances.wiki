@@ -51,16 +51,16 @@ TODO:
 
 - Fields descriptions and units are now available through the Restful API #2630
 
-`# curl http://0.0.0.0:61208/api/4/cpu/total
-{"total":6.3}
-#curl http://0.0.0.0:61208/api/4/cpu/total/description
-"Sum of all CPU percentages (except idle)."`
+    # curl http://0.0.0.0:61208/api/4/cpu/total
+    {"total":6.3}
+    # curl http://0.0.0.0:61208/api/4/cpu/total/description
+    "Sum of all CPU percentages (except idle)."
 
 - Make the left menu configurable (in Curses and WebUI) #2648 
 
-`[outputs]
-# Set the the Curses and WebUI interface left menu plugin list (comma-separated)
-left_menu=network,diskio`
+    [outputs]
+    # Set the the Curses and WebUI interface left menu plugin list (comma-separated)
+    left_menu=network,diskio
 
 Display:
 
