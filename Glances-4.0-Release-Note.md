@@ -21,8 +21,8 @@ Those option define a comma separated list of Glances filter (example bellow):
 
 Example number two, export all processes with the name 'python' or 'bash':
 
-`[processlist]`
-`export=.*python.*,.*bash.*`
+    [processlist]
+    export=.*python.*,.*bash.*
 
 Note: or the --export-process-filter ".python.,.bash." option in the command line.
 
