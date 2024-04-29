@@ -1,12 +1,6 @@
-If you want to install and test the [DEVELOP](https://github.com/nicolargo/glances/tree/develop) branch without deleting/uninstall your stable version, you have two options:
+If you want to install and test the [DEVELOP](https://github.com/nicolargo/glances/tree/develop) branch without deleting/uninstall your stable version, you can follow this procedure.
 
-# Use the Pypi test repository (for kids)
-
-    pip install -i https://test.pypi.org/simple/ Glances
-
-# Use a Python virtual environment (the easy and standard way)
-
-## Install pre-resquisites
+## Install pre-resquisites:
 
     pip install --user virtualenv
 
@@ -14,9 +8,11 @@ On Debian like system:
 
     apt install python-dev 
 
-On Redhat like system
+On Redhat like system:
 
-    yum install python-develop 
+    dnf install python-develop 
+
+Note: on others Linux Operating System please install the statics Python development libraries. 
 
 ## Download Glances
 
@@ -29,7 +25,6 @@ On Redhat like system
 ## Create the test environment
 
     cd ~/tmp/glances
-    make venv-python
     make venv
 
 ## Test the environment
@@ -56,7 +51,7 @@ And the client (on a second terminal):
     cd ~/tmp/glances
     make run-client
 
-### Browser mode
+### Browser mode (on a third terminal)
 
     cd ~/tmp/glances
     make run-browser
@@ -86,4 +81,4 @@ Then you need a GitHub account (it's free...) to log bug on the Glances' tracker
 * A copy/paste of relevant messages in the log file (glances.log)
 * A copy/paste of _make show-issue_
 
-Thks !
+Thanks for your time !
