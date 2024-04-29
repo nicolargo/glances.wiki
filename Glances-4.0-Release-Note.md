@@ -63,7 +63,7 @@ As Glances version 4 is no longer supported Python 2, Wifi plugin has been refac
 
 Glances parses the /proc/net/wireless file on new Linux kernel.
 
-[Wifi plugin](https://github.com/nicolargo/glances/blob/develop/docs/_static/wifi.png?raw=true) 
+![image](https://github.com/nicolargo/glances/assets/776747/e7957409-5e3c-40b9-8d77-e20d29414932)
 
 Note: more details in issue #1377.
 
@@ -104,11 +104,15 @@ It is now possible to configure the plugins list displayed in the Curses and Web
 
 Display:
 
-![Configurable left menu](https://private-user-images.githubusercontent.com/776747/320296498-db67403b-de23-4edb-a503-84c6e8235cf2.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MTI1MDc3MTUsIm5iZiI6MTcxMjUwNzQxNSwicGF0aCI6Ii83NzY3NDcvMzIwMjk2NDk4LWRiNjc0MDNiLWRlMjMtNGVkYi1hNTAzLTg0YzZlODIzNWNmMi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwNDA3JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDQwN1QxNjMwMTVaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT03NWJhNDJkMjZlOWQ4YjE3OGUzNDQ4M2Q2NDk1NDk1YmNkNGJkYTYzMGNmMjhhNWNhMzFlZjQ0OTYyYzQ3MWZlJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.yWp63T1-KfhAugw0b_KNCxUm1uc87zZgLTGrhAFBIuk)
+![image](https://github.com/nicolargo/glances/assets/776747/2800a593-69ee-453f-89bd-f785f05192a9)
 
-# Quick look plugin is now configurable
+## Quick look plugin is now configurable
 
 By default it displays CPU, Memory and Load information.
+
+![image](https://github.com/nicolargo/glances/assets/776747/fbea3f8e-68b3-4953-9fa9-c7271feff358)
+
+Example to cam back to the Glances version 3.0 configuration (with swap instead of load):
 
     [quicklook]
     # Stats list (default is cpu,mem,load)
@@ -119,7 +123,20 @@ By default it displays CPU, Memory and Load information.
 
 Note: More information in issue #2662.
 
-- Display guest CPU statistic in the CPU plugin
+## Enhance per CPU display
+
+Number of cores increase, so the "Per CPU" plugin has been adpated in order to display the top 'n' CPU consuption ('n' is configurable from the Glances configuration file through the *max_cpu_display* option in the *percpu* section (default is 4 CPUs).
+
+![image](https://github.com/nicolargo/glances/assets/776747/adc3aeb2-971c-4bf6-9f0c-a8d62d3e3409)
+
+Note: see more details in issue #2734.
+
+## Display guest CPU statistic in the CPU plugin
+
+On Linux, *guest* CPU is percentage of time a virtual CPU spends servicing another virtual CPU under the control of the kernel.
+
+![image](https://github.com/nicolargo/glances/assets/776747/8fb9e110-5c40-4036-bb78-1c2d1ed560f4)
+
 
 - Ability to hide Engine and Pod columns in Containers #2423
 
