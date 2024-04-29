@@ -10,23 +10,23 @@ DRAFT UNDER CONSTRUCTION
 Thanks to the new software architecture it is now possible to export individual processes stats.
 
 You should define the processes to export from the configuration file (section processlist /option export) 
-or via the --export-process-filter option in the command line.
+or via the --export-process-filter option on the command line.
 
-Those option define a comma separated list of Glances filter (example bellow):
+Those options are a comma separated list of Glances filter (example bellow):
 
-* python: Filter processes name or command line starting with python (regexp)
-* .*python.*: Filter processes name or command line containing python (regexp)
-* username:nicolargo: Processes of nicolargo user (key:regexp)
+* python.*: Filter processes name or command line starting with python
+* .*python.*: Filter processes name or command line containing python
+* username:nicolargo: Processes belong to nicolargo user
 * cmdline:\/usr\/bin.*: Processes starting by /usr/bin
 
-Example number two, export all processes with the name 'python' or 'bash':
+The following example exports all processes with the name 'python' or 'bash':
 
     [processlist]
     export=.*python.*,.*bash.*
 
 Note: or the --export-process-filter ".python.,.bash." option in the command line.
 
-Example number three, export all processes belong to 'nicolargo' user:
+Another example exports all processes belong to 'nicolargo' user:
 
     [processlist]
     export=username:nicolargo
@@ -45,8 +45,18 @@ the output CSV file will look like:
 
 Note: more detail in issue #794.
 
-TODO:
-- GPU monitoring (AMD / ATI) #993 
+## GPU plugin now support AMD GPU
+
+Lasts Linux Kernel expose the GPU stats in the /sys/class/drm folder. 
+
+So, additionally to NVidia cards and without any external lib, Glances can display AMD GPU stats: 
+
+![image](https://github.com/nicolargo/glances/assets/776747/01d8cd20-6483-4922-a611-aeff2b104971)
+
+GPU plugin software architecture has been re-factorized in order to easily add others cards in the future (Intel).
+
+Note more detail in issue #993
+
 - Refactor alias configuration and allow alias for fs devices #1735 
 - Wifi plugin is back #1377
 
