@@ -142,9 +142,16 @@ On Linux, *guest* CPU is percentage of time a virtual CPU spends servicing anoth
 
 # Improvements
 
-TODO:
-- Speed up Glances launch #1534 
-- Huge improvement of the Restful API documentation: https://github.com/nicolargo/glances/blob/develop/docs/api.rst
+## Speed up Glances launch 
+
+Glances version 3 takes between 2 and 3 seconds to start. 
+Glances version 4 takes less than 1 seconds to start, with all plugins. 
+
+See #1534 for more information.
+ 
+## Huge improvement of the Restful API documentation
+
+More example and information available in the single page documentation: https://github.com/nicolargo/glances/blob/develop/docs/api.rst
 
 # Bug fixes
 
@@ -164,13 +171,17 @@ Minimal requirements for Glances version 4:
 - defusedxml
 - packaging
 - ujson
-- pytz
 - pydantic
+- fastapi (for WebUI / RestFull API)
+- uvicorn (for WebUI / RestFull API)
+- orjson (for WebUI / RestFull API)
+- jinja2 (for WebUI / RestFull API)
 
-Changes done between the version 3 and the version 4:
+Majors changes between Glances version 3 and version 4:
 - Bottle has been replaced by FastAPI and Uvicorn
 - CouchDB has been replaced by PyCouchDB
 - nvidia-ml-py has been replaced by py3nvml
+- pysnmp has been replaced by pysnmp-lextudio
 
 ## APIs
 
