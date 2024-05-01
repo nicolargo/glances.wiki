@@ -142,7 +142,7 @@ On Linux, *guest* CPU is percentage of time a virtual CPU spends servicing anoth
 
 # Improvements
 
-## Speed up Glances launch 
+## Speed up Glances launch 
 
 Glances version 3 takes between 2 and 3 seconds to start. 
 Glances version 4 takes less than 1 seconds to start, with all plugins. 
