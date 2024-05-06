@@ -140,6 +140,16 @@ On Linux, *guest* CPU is percentage of time a virtual CPU spends servicing anoth
 
 - Ability to hide Engine and Pod columns in Containers #2423
 
+## A new logo !
+
+Last and not least, thanks to Elad @eBarazi...
+
+![image](https://github.com/nicolargo/glances/assets/776747/9e0f48f9-daee-4708-8de5-c53023188c1e)
+
+a new logo is released...
+
+![image](https://github.com/nicolargo/glances/assets/776747/2d49bc6d-b6ae-44cb-8bd9-10a1ee5a01cd)
+
 # Improvements
 
 ## Speed up Glances launch 
