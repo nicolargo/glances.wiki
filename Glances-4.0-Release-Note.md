@@ -137,7 +137,6 @@ On Linux, *guest* CPU is percentage of time a virtual CPU spends servicing anoth
 
 ![image](https://github.com/nicolargo/glances/assets/776747/8fb9e110-5c40-4036-bb78-1c2d1ed560f4)
 
-
 - Ability to hide Engine and Pod columns in Containers #2423
 
 ## A new logo !
@@ -174,9 +173,11 @@ TODO:
 
 Support of Python 2 has been removed. Glances needs **Python 3.8 or higher**.
 
-# Python dependencies
+## Python dependencies
 
-Minimal requirements for Glances version 4:
+For package maintainers, please note that standards dependencies have changed.
+
+Minimal requirements for Glances version 4 are:
 - psutil
 - defusedxml
 - packaging
@@ -197,6 +198,24 @@ Majors changes between Glances version 3 and version 4:
 
 - **XML/RPC API** have changed between Glances 3 and Glances 4. It is **not** possible to use a Glances 3.x client with a Glances 4.x.
 - **Restful API** upgraded to version 4 (default entry point is http://localhost:61208/api/4).
+
+## Alias definition change in the configuration file
+
+Glances version 3.x and lower:
+
+    sda1_alias=InternalDisk
+    sdb1_alias=ExternalDisk
+
+Glances version 4.x and higher:
+
+    alias=sda1:InternalDisk,sdb1:ExternalDisk
+
+More details in issue #1735.
+
+## Others
+
+* Alert data model change from a list of list to a list of dict #2633
+* Docker memory usage uses the same algorithm than docker stats #2637
 
 # Ready to install/upgrade ?
 
