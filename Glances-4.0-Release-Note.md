@@ -180,7 +180,6 @@ Minimal requirements for Glances version 4 are:
 - pydantic
 - fastapi (for WebUI / RestFull API)
 - uvicorn (for WebUI / RestFull API)
-- orjson (for WebUI / RestFull API)
 - jinja2 (for WebUI / RestFull API)
 
 Majors changes between Glances version 3 and version 4:
