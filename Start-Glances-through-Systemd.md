@@ -13,8 +13,8 @@ After=network.target
 
 [Service]
 ExecStart=/usr/local/bin/glances -s
-Restart=on-abort
-RemainAfterExit=yes
+Restart=always
+RemainAfterExit=no
 
 [Install]
 WantedBy=multi-user.target
@@ -29,8 +29,8 @@ After=network.target
 
 [Service]
 ExecStart=/usr/local/bin/glances -w
-Restart=on-abort
-RemainAfterExit=yes
+Restart=always
+RemainAfterExit=no
 
 [Install]
 WantedBy=multi-user.target
