@@ -45,8 +45,8 @@ After=network.target influxd.service
 
 [Service]
 ExecStart=/usr/local/bin/glances --quiet --export influxdb
-Restart=on-failure
-RemainAfterExit=yes
+Restart=always
+RemainAfterExit=no
 RestartSec=30s
 TimeoutSec=30s
 
