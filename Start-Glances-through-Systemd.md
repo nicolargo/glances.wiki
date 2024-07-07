@@ -62,3 +62,6 @@ WantedBy=multi-user.target
 
     sudo systemctl start glances.service
 
+# And SeLinux ?
+
+If your system is protected by SeLinux, please read the following tips: https://github.com/nicolargo/glances/issues/2673#issuecomment-2212320260
