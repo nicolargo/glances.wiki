@@ -17,7 +17,3 @@ First page [on Hackers News !](http://news.ycombinator.com/item?id=4470590)
 A post [on LinuxFR.org](http://linuxfr.org/news/glances-affiche-l%C3%A9tat-de-votre-syst%C3%A8me-en-un-clin-doeil)
 
 Also [in Russia (Russian)](http://www.ashep.org/2013/glances-udobnyj-monitoring-sistemy/#.URoZO5VHc7w)
-
-# Glances first place in the GitHub Top Star October 2012:
-
-![Glances Top App GitHub](https://dl.dropbox.com/u/1112933/github-top-star.png)
