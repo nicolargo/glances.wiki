@@ -18,11 +18,14 @@ foo is an example... to be replace by your plugin name.
 
 ## Create the plugin script
 
-In the glances/plugins folder, create a glances_foo.py file. 
+In the glances/plugins folder, create a foo sub-folder and a foo/__init__.py file. 
 
-You can use the following skeleton: https://gist.github.com/nicolargo/505e5603217c8c4f8adf779dda558841
+You can use the following skeleton for the __init__.py file: https://gist.github.com/nicolargo/505e5603217c8c4f8adf779dda558841
 
-This skeleton is only compliant with Glances 2.x.
+* **fields_description** (mandatory) is a global variable with fields description for API
+* **items_history_list** (optional) is a global variable list of field to be saved in the history
+* **class PluginModel(GlancesPluginModel)** is the main class (do not change the name), all method should be defined inside this class
+* 
 
 ## Init your plugin in the main script
 
