@@ -19,6 +19,21 @@ Add the main repository as upstream
 
 `git remote add upstream git@github.com:nicolargo/glances.git`
 
+## Clone the Glances repository
+
+Create the development environment:
+
+`make venv`
+
+Run the unit-test locally:
+
+`make test`
+
+Run Glances locally:
+
+`make run`
+
+or run-webserver, ru-server, run-client, run-browser.
 
 ## Correct a bug or add a new feature
 
@@ -38,25 +53,20 @@ Note: replace BRANCH by your bug/feature name (ex: bug/issue666 or feature/issue
 
 It's time to code...
 
-Your code should be PEP compliant. Here are my Atom's packages:
+Your code should be PEP compliant, you can check it with:
 
-* autocomplete-python
-* linter-pycodestyle
-* linter-pydocstyle
-* linter-python-pep8
-* python-indent
-* python-tools
+`make lint`
 
 Commit your branch:
 
-`git commit -a -m "Description"`
+`git commit -a -m "Description - #6666"`
 
 Get latest works from others developer:
 
-`git pull origin feature/NEWFEATURE`
+`git pull origin feature/issue666`
 
 Push it:
 
-`git push -u origin feature/NEWFEATURE`
+`git push -u origin feature/issue666`
 
 Send a message (in the relative issue thread), your code will be review by the Glances team. When all is good, use the [pull request function](https://help.github.com/articles/using-pull-requests) in GitHub to propose your new feature.
