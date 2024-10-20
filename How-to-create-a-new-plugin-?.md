@@ -22,10 +22,36 @@ In the glances/plugins folder, create a foo sub-folder and a foo/__init__.py fil
 
 You can use the following skeleton for the __init__.py file: https://gist.github.com/nicolargo/505e5603217c8c4f8adf779dda558841
 
-* **fields_description** (mandatory) is a global variable with fields description for API
+* **fields_description** is a global variable with fields description for API
 * **items_history_list** (optional) is a global variable list of field to be saved in the history
-* **class PluginModel(GlancesPluginModel)** is the main class (do not change the name), all method should be defined inside this class
-* 
+* **class PluginModel** is the main class (do not change the name), all the followings methods should be defined inside this class, it's a child of GlancesPluginModel.
+
+### __init__ method
+
+self.display_curse = True should be True if you want to display it in UI 
+Variables from the configuration file (where a [foo] section should be created) can be reached with:
+
+    config.get_bool_value(self.plugin_name, 'variable_name', default=<default value if not defined>)
+
+### get_key method (optional)
+
+In case of foo return a list of dict, define the key in the dict.
+
+For example, for the DiskIO plugin, the key is th disk_name.
+
+### update method
+
+Call at every refresh, it should set the self.stats variable with the stats used by the plugin. 
+
+self.stats should be init with get_init_value method.
+
+### update_views method (optional)
+
+Call at every refresh, it should set the self.views variable with the information needed to display the stats in the UI.
+
+### msg_curse method
+
+Call by the TUI in order to define how to display the stats.
 
 ## Init your plugin in the main script
 
@@ -35,69 +61,39 @@ Edit the glances/main.py script and add the following line in the init_args meth
 
 ## Add your plugin in the curses interface
 
-Edit the glances/outputs/glances_curses.py script and add your plugin to one of the following functions (where you want the plugin to be displayed):
+Edit the glances/outputs/glances_curses.py script and add your plugin to one of the following variable in the _GlancesCurses class:
 
-* self.__display_firstline
-* self.__display_secondline
-* self.__display_left
-* self.__display_right(__stat_display)
+* _top
+* _left_sidebar
+* _right_sidebar
 
-Also add shortcut to the _hotkeys variable in the _GlancesCurses classe.
+Also add shortcut to the _hotkeys variable in the same _GlancesCurses class.
 
 ## Add your plugin in the Web interface
 
-Create a glances/outputs/static/html/plugins/foo.html page with the following line:
+In the glances/outputs/static/js/App.vue file, add:
 
-    <span class="title">{{ statsCloud.getProvider() }}</span> {{ statsCloud.getInstance() }}
+    import GlancesPluginFoo from './components/plugin-foo.vue';
 
-Add the following line to the glances/outputs/static/html/stats.html page (where you want the plugin to be displayed):
+also in App.vue, add shortcut in setupHotKeys method.
 
-    <div class="pull-left">
-        <section id="foo" ng-include src="'plugins/foo.html'"></section>
-    </div>
+If your plugin is in the left menu, add it in the glances/outputs/static/js/uiconfig.json file
 
-Edit the glances/outputs/static/js/controllers.js file and insert the following line in the GlancesStats.getData function:
+In glances/outputs/static/js/components create a new plugin-foo.vue file (you can use another plugin-*.vue file to create the new one).
 
-    $scope.statsCloud = GlancesStats.getPlugin('foo');
+The rebuild the WebUI with:
 
-Edit the  glances/outputs/static/js/services/core/stats.js file and insert add the following line to the _plugins variable:
+    make webui
 
-    'foo': 'GlancesPluginFoo',
+And test it with:
 
-Create the glances/outputs/static/js/services/plugins/cloud.js file with the following content (to be adapted to your needs):
-
-    glancesApp.service('GlancesPluginCloud', function() {
-        var _pluginName = "cloud";
-        var _provider = null;
-        var _instance = null;
-    
-        this.setData = function(data, views) {
-            data = data[_pluginName];
-            data = {"region": "R", "instance-type": "IT", "ami-id": "AMI", "instance-id": "IID"};
-    
-            if (data['ami-id'] !== undefined) {
-              _provider = 'AWS EC2';
-              _instance =  data['instance-type'] + ' instance ' + data['instance-id'] + ' (' + data['region'] + ')';
-            }
-        }
-    
-        this.getProvider = function() {
-          return _provider;
-        }
-    
-        this.getInstance = function() {
-          return _instance;
-        }
-    });
-
-And finally **generate** the public files ([read the README file](https://github.com/nicolargo/glances/blob/develop/glances/outputs/static/README.md)).
+    make run-webserver
 
 ## Test 
 
-Test your branch with both Python 2 and Python 3.
+If relevant, create a new unit test in the unitest.py file.
 
 ## Pull request
 
-... on the DEVELOP branch !
+When everything is ok then create a pull request on the DEVELOP branch !
 
-The end...
