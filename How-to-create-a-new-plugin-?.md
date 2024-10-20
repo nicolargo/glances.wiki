@@ -1,6 +1,6 @@
 First of all, have a look [on existing plugins](https://glances.readthedocs.io/en/latest/aoa) and ask you a simple question: is it possible to improve an existing plugin instead of create a new one ? 
 
-Second question, is it possible to use a AMP configuration ? Glances proposes [an Application Monitoring Process (AMP)](http://glances.readthedocs.io/en/stable/aoa/amps.html) where you can monitor and run action (script).
+Second question, is it possible to use an AMP configuration ? Glances proposes [an Application Monitoring Process (AMP)](http://glances.readthedocs.io/en/stable/aoa/amps.html) where you can monitor and run action (script).
 
 If you answer "no" to the previous questions, this page will drive you in the process of creating a new Glances plugin.
 
