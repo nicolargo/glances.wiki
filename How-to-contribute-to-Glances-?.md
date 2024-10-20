@@ -19,21 +19,22 @@ Add the main repository as upstream
 
 `git remote add upstream git@github.com:nicolargo/glances.git`
 
-## Add a new feature ?
+
+## Correct a bug or add a new feature
 
 Update your repository with the upstream:
 
 `git fetch upstream`
 
-Alls news features should be made from the _DEVELOP_ branch.
+All news features should be made from the _DEVELOP_ branch.
 
 `git checkout develop`
 
-Create the feature branch:
+Create bug/feature branch:
 
-`git checkout -b NEWFEATURE`
+`git checkout -b BRANCHNAME`
 
-Note: replace NEWFEATURE by your feature name
+Note: replace BRANCH by your bug/feature name (ex: bug/issue666 or feature/issue666)
 
 It's time to code...
 
