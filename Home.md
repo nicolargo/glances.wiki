@@ -25,3 +25,7 @@ Others softwares can grab Glances statistics using the following API:
 * [RESTFUL/JSON API](https://github.com/nicolargo/glances/wiki/The-Glances-RESTFULL-JSON-API)
 
 Some examples are available in the following Python notebook: https://colab.research.google.com/drive/11JIK4RLfuZHNhGlUl2bAHmT7jP2IfVmJ?usp=sharing#scrollTo=U6hEBLuvzYbs
+
+# Glances stats
+
+Glances is used by a lot of people, see [some stats here](https://pypistats.org/packages/glances).
