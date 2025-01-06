@@ -28,4 +28,4 @@ Some examples are available in the following Python notebook: https://colab.rese
 
 # Glances stats
 
-Glances is used by a lot of people, see [some stats here](https://pypistats.org/packages/glances).
+Glances is used by a lot of peoples, see [some stats here](https://pypistats.org/packages/glances).
