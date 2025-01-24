@@ -10,9 +10,11 @@ On the [Tree House Show (Youtube Video ~ at 1m34s)](http://www.youtube.com/watch
 
 and on the [the Linux Action Show (Youtube Video)](http://youtu.be/68U8HI4tXws?t=6m55s)
 
+On Youtube, [BigBearTechWorld](https://www.youtube.com/@bigbeartechworld) explains [how to Install Glances on Proxmox LXC](https://www.youtube.com/watch?v=0rctfKO9678)
+
 # On Websites
 
-First page [on Hackers News !](http://news.ycombinator.com/item?id=4470590)
+First page [on Hackers News !](http://news.ycombinator.com/item?id=4470590) 
 
 A post [on LinuxFR.org](http://linuxfr.org/news/glances-affiche-l%C3%A9tat-de-votre-syst%C3%A8me-en-un-clin-doeil)
 
