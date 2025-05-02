@@ -31,6 +31,9 @@ Value is a dict with the following keys/values:
 * unit (string): unit type (percent, byte, bytepersecond, megabyte, timestamp, hertz, dBm, number, string, float, int, list)
 * rate (bool): if True then compute and add *_gauge and *_rate_per_is fields
 * min_symbol (char): Auto unit should be used if value > than 1 'X' (K, M, G)...  
+* log: alert (display with a specific color) and log (in the alert panel) this field regarding threshold 
+* alert: alert (display with a specific color) this field regarding threshold
+* optional: the field is tagged as optional, so it can be hidden in the UI if space is not available
 
 **items_history_list** (optional) is a global variable list of field to be saved in the history
 
