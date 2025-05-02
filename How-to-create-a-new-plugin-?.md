@@ -24,7 +24,8 @@ You can use the following skeleton for the __init__.py file: https://gist.github
 
 **fields_description** is a global variable with fields description for API
 
-It's a dict of dict with key=<field name> and value=<dict> with the following keys/values:
+It's a dict of dict with key=field name and value=dict.
+Value is a dict with the following keys/values:
 * description (string): Human readable description
 * short_name (string): Shortname to use in TUI and WebUI
 * unit (string): unit type (percent, byte, bytepersecond, megabyte, timestamp, hertz, dBm, number, string, float, int, list)
