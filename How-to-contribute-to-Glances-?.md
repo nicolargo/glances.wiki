@@ -63,7 +63,9 @@ Commit your branch:
 
 Get latest works from others developer:
 
-`git pull origin feature/issue666`
+`git fetch`
+
+`git rebase develop feature/issue666`
 
 Push it:
 
