@@ -22,9 +22,18 @@ In the glances/plugins folder, create a foo sub-folder and a foo/__init__.py fil
 
 You can use the following skeleton for the __init__.py file: https://gist.github.com/nicolargo/505e5603217c8c4f8adf779dda558841
 
-* **fields_description** is a global variable with fields description for API
-* **items_history_list** (optional) is a global variable list of field to be saved in the history
-* **class <Plugin name>Plugin** is the main class (example for the foo plugin: FooPlugin), all the followings methods should be defined inside this class, it's a child of GlancesPluginModel.
+**fields_description** is a global variable with fields description for API
+
+It's a dict of dict with key=<field name> and value=<dict> with the following keys/values:
+* description (string): Human readable description
+* short_name (string): Shortname to use in TUI and WebUI
+* unit (string): unit type (percent, byte, bytepersecond, megabyte, timestamp, hertz, dBm, number, string, float, int, list)
+* rate (bool): if True then compute and add *_gauge and *_rate_per_is fields
+* min_symbol (char): Auto unit should be used if value > than 1 'X' (K, M, G)...  
+
+**items_history_list** (optional) is a global variable list of field to be saved in the history
+
+**class <Plugin name>Plugin** is the main class (example for the foo plugin: FooPlugin), all the followings methods should be defined inside this class, it's a child of GlancesPluginModel.
 
 ### __init__ method
 
