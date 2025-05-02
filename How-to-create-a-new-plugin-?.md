@@ -24,7 +24,7 @@ You can use the following skeleton for the __init__.py file: https://gist.github
 
 * **fields_description** is a global variable with fields description for API
 * **items_history_list** (optional) is a global variable list of field to be saved in the history
-* **class PluginModel** is the main class (do not change the name), all the followings methods should be defined inside this class, it's a child of GlancesPluginModel.
+* **class <Plugin name>Plugin** is the main class (example for the foo plugin: FooPlugin), all the followings methods should be defined inside this class, it's a child of GlancesPluginModel.
 
 ### __init__ method
 
