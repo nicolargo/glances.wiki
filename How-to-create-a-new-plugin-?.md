@@ -34,6 +34,7 @@ Value is a dict with the following keys/values:
 * log: alert (display with a specific color) and log (in the alert panel) this field regarding threshold 
 * alert: alert (display with a specific color) this field regarding threshold
 * optional: the field is tagged as optional, so it can be hidden in the UI if space is not available
+* display: should display the stat in the UIs (default is True)
 
 **items_history_list** (optional) is a global variable list of field to be saved in the history
 
