@@ -1,4 +1,37 @@
-If you want to install and test the [DEVELOP](https://github.com/nicolargo/glances/tree/develop) branch without deleting/uninstall your stable version, you can follow this procedure.
+If you want to install and test the [DEVELOP](https://github.com/nicolargo/glances/tree/develop) branch without deleting/uninstall your stable version, you can follow one of those procedures.
+
+# Procedure number 1: Use the Pypi Test repository in a virtual environment
+
+Create a Python virtual environment 
+
+    python3 -m venv venv-test-glances
+
+Go inside:
+
+    cd venv-test-glances
+    cd bin
+
+Install some deps
+
+    ./pip install setuptools
+
+If you are *not* on Windows operating system:
+
+    ./pip install shtab
+
+Then install the targeted Glances version (example for Glances 4.3.2.dev4):
+
+    ./pip install -i https://test.pypi.org/simple/ Glances==4.3.2.dev4
+
+Check the result:
+
+    ./glances -V
+    Glances version:	4.3.2_dev04
+    Glances API version:	4
+    PsUtil version:		5.8.0
+    Log file:		/home/nicolargo/.local/share/glances/glances.log
+
+# Procedure number 2: Install the full development stack
 
 ## Install pre-resquisites:
 
