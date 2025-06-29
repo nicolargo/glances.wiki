@@ -26,6 +26,8 @@ Others softwares can grab Glances statistics using the following API:
 
 Some examples are available in the following Python notebook: https://colab.research.google.com/drive/11JIK4RLfuZHNhGlUl2bAHmT7jP2IfVmJ?usp=sharing#scrollTo=U6hEBLuvzYbs
 
+An OpenAPI specification for the Glances API is also available at: https://raw.githubusercontent.com/nicolargo/glances/refs/heads/develop/docs/openapi.json
+
 # Glances stats
 
 Glances is used by a lot of peoples, see [some stats here](https://pypistats.org/packages/glances).
