@@ -29,7 +29,7 @@ See full documentation [here](https://github.com/nicolargo/glances/blob/develop/
 
 Others software can connect to Glances server using the followings API:
 
-* [XMLRPC/JSON API version 2](https://github.com/nicolargo/glances/wiki/The-Glances-2.x-API-How-to) (or obsolete [version 1](https://github.com/nicolargo/glances/wiki/The-Glances-1.x-API-How-to)) 
+* [XMLRPC/JSON API version 2](https://github.com/nicolargo/glances/wiki/The-Glances-XML-RPC-API-How-to) 
 * [RESTFUL/JSON API](https://github.com/nicolargo/glances/wiki/The-Glances-RESTFULL-JSON-API)
 
 Some examples are available in the following Python notebook: https://colab.research.google.com/drive/11JIK4RLfuZHNhGlUl2bAHmT7jP2IfVmJ?usp=sharing#scrollTo=U6hEBLuvzYbs
