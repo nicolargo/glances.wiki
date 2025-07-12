@@ -34,7 +34,7 @@ Others software can connect to Glances server using the followings API:
 
 Some examples are available in the following Python notebook: https://colab.research.google.com/drive/11JIK4RLfuZHNhGlUl2bAHmT7jP2IfVmJ?usp=sharing#scrollTo=U6hEBLuvzYbs
 
-An OpenAPI specification for the Glances API is also available at: https://raw.githubusercontent.com/nicolargo/glances/refs/heads/develop/docs/openapi.json
+An OpenAPI specification for the Glances API is also available at: https://raw.githubusercontent.com/nicolargo/glances/refs/heads/develop/docs/api/openapi.json
 
 # Glances stats
 
