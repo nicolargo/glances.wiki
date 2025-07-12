@@ -19,7 +19,15 @@ Glances is a multi-platform software, so we need beta-testers. If you want to in
 
 # Glances API
 
-Others softwares can grab Glances statistics using the following API:
+## Python API
+
+A Python API is available.
+
+See full documentation [here](https://github.com/nicolargo/glances/blob/develop/docs/api/python.rst).
+
+## Server API
+
+Others software can connect to Glances server using the followings API:
 
 * [XMLRPC/JSON API version 2](https://github.com/nicolargo/glances/wiki/The-Glances-2.x-API-How-to) (or obsolete [version 1](https://github.com/nicolargo/glances/wiki/The-Glances-1.x-API-How-to)) 
 * [RESTFUL/JSON API](https://github.com/nicolargo/glances/wiki/The-Glances-RESTFULL-JSON-API)
