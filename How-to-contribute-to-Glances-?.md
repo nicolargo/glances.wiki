@@ -21,6 +21,10 @@ Add the main repository as upstream
 
 ## Clone the Glances repository
 
+Uv should be installed on your system!
+
+`make uv`
+
 Create the development environment:
 
 `make venv`
