@@ -81,9 +81,9 @@ Send a message (in the relative issue thread), your code will be review by the G
 
 Use uv:
 
-`uv add --group <group> <newdep>`
+`uv add --optional <optional group> <newdep>`
 
-See groups list in the pyproject.toml file.
+See optional groups list in the pyproject.toml file (project.optional-dependencies section).
 
 Be sure that:
 
