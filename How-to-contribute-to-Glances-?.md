@@ -76,3 +76,21 @@ Push it:
 `git push -u origin feature/issue666`
 
 Send a message (in the relative issue thread), your code will be review by the Glances team. When all is good, use the [pull request function](https://help.github.com/articles/using-pull-requests) in GitHub to propose your new feature.
+
+## Need to add a new Python dependency ?
+
+Use uv:
+
+`uv add --group <group> <newdep>`
+
+See groups list in the pyproject.toml file.
+
+Be sure that:
+
+- the dependency is compliant with Glances license 
+- is up to date (for cyber security reason)
+- is compatible with all operating system (if not, it should be managed in the code)
+
+
+
+
