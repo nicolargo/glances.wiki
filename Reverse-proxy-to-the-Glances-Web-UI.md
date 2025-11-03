@@ -11,25 +11,6 @@
       proxy_set_header X-Forwarded-Proto $scheme;
     }
 
-Note: for Glances version previous to 2.11
-
-    port_in_redirect off;
-    
-    location / {
-            if ($http_referer ~ "^https?://[^/]+/glances"){
-                    rewrite ^/(.*) https://$http_host/glances/$1 redirect;
-            }    
-    }
-    
-    location /glances/ {
-      rewrite /glances/(.*) /$1 break;
-      proxy_pass http://localhost:61208/;
-      proxy_set_header Host $http_host;
-      proxy_set_header X-Real-IP $remote_addr;
-      proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-      proxy_set_header X-Forwarded-Proto $scheme;
-    }
-
 # Apache configuration
 
     RewriteEngine on
