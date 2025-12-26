@@ -27,6 +27,8 @@ Uv should be installed on your system!
 
 Create the development environment:
 
+`make venv-dev`
+
 `make venv`
 
 Run the unit-test locally:
