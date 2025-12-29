@@ -6,5 +6,5 @@
 
 Note: Draw stored in the glancesv5 branch.
 
-![](https://github.com/nicolargo/glances/raw/glancesv5/docs/_static/glances-architecture-v5.excalidraw)
+![Excalidraw](https://github.com/nicolargo/glances/raw/glancesv5/docs/_static/glances-architecture-v5.excalidraw)
 
