@@ -1,8 +1,8 @@
-# Glances v4
+# Glances v4 (current stable release)
 
 ![](https://github.com/nicolargo/glances/raw/develop/docs/_static/glances-architecture.png)
 
-# Glances v5 (future major version)
+# Glances v5 (future major release)
 
 Note: Draw stored in the glancesv5 branch.
 
