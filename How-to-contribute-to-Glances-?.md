@@ -2,8 +2,8 @@ Glances development factory uses the spirit of the the 'git flow' workflow: http
 
 The following branches are available:
 * master: this is the master and stable branch, all the continuous integration is based on this branch. *Nothing* should be pulled request on this branch.
-* develop: this is the main development branch for Glances 3.x. The pull request for news features should be done on this branch.
-* release/glances2: this is the maintenance branch for Glances 2.x. Only hotfix pull request could be done on this branch. 
+* develop: this is the main development branch for Glances 4.x. The pull request for news features should be done on this branch.
+* release/glances2: this is the maintenance branch for Glances 3.x. Only hotfix pull request could be done on this branch. 
 
 ## Clone the Glances repository
 
@@ -21,15 +21,16 @@ Add the main repository as upstream
 
 ## Clone the Glances repository
 
-Uv should be installed on your system!
+Uv should be installed on your system (if it is not the case, follow this link: https://docs.astral.sh/uv/getting-started/installation/)!
 
 `make uv`
 
 Create the development environment:
 
-`make venv-dev`
-
-`make venv`
+```
+make venv-dev
+make venv
+```
 
 Run the unit-test locally:
 
@@ -57,11 +58,14 @@ Create bug/feature branch:
 
 Note: replace BRANCH by your bug/feature name (ex: bug/issue666 or feature/issue666)
 
-It's time to code...
+_**It's time to code...**_
 
 Your code should be PEP compliant, you can check it with:
 
-`make lint`
+```
+make lint
+make format
+```
 
 Commit your branch:
 
